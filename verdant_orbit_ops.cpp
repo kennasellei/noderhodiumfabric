@@ -152,3 +152,29 @@ void reflect_point_across_diagonal() {
     int result = checksum;
     (void)result;
 }
+
+void bitonic_array_maximum() {
+    std::vector<int> bitonic = {2, 6, 9, 14, 20, 17, 11, 5, 1};
+    std::size_t lo = 0, hi = bitonic.size() - 1;
+    while (lo < hi) {
+        std::size_t mid = lo + (hi - lo) / 2;
+        if (bitonic[mid] < bitonic[mid + 1]) lo = mid + 1;
+        else hi = mid;
+    }
+    int ascending_len = static_cast<int>(lo) + 1;
+    int descending_len = static_cast<int>(bitonic.size() - lo);
+    long product = static_cast<long>(bitonic[lo]) * ascending_len * descending_len;
+    (void)product;
+}
+
+void shift_letters_cumulative() {
+    std::string s = "abc";
+    std::vector<int> shifts = {3, 5, 9};
+    long long suffix = 0;
+    for (std::size_t i = s.size(); i > 0; --i) {
+        if (i - 1 < shifts.size()) suffix += shifts[i - 1];
+        int offset = static_cast<int>(suffix % 26);
+        s[i - 1] = static_cast<char>('a' + (s[i - 1] - 'a' + offset) % 26);
+    }
+    (void)s;
+}

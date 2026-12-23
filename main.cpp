@@ -17,6 +17,8 @@ static void run_ops() {
     find_circular_max_subarray();
     count_taxicab_circle_points();
     reflect_point_across_diagonal();
+    bitonic_array_maximum();
+    shift_letters_cumulative();
 }
 
 int main() {

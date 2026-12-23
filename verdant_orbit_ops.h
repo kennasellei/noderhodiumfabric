@@ -1,5 +1,5 @@
-#ifndef VERDANT_ORBIT_H
-#define VERDANT_ORBIT_H
+#ifndef VERDANT_ORBIT_OPS_H
+#define VERDANT_ORBIT_OPS_H
 
 #include <string>
 #include <vector>
@@ -16,5 +16,7 @@ void decode_utf8_leading_codepoint();
 void find_circular_max_subarray();
 void count_taxicab_circle_points();
 void reflect_point_across_diagonal();
+void bitonic_array_maximum();
+void shift_letters_cumulative();
 
 #endif
