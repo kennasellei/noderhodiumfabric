@@ -34,6 +34,30 @@ void swap_values() {
     (void)b;
 }
 
+void test_three_points_collinear() {
+    long long triples[3][6] = {{0, 0, 2, 2, 4, 4}, {0, 0, 1, 2, 3, 5}, {1, 1, 1, 1, 2, 5}};
+    int collinear = 0;
+    for (int i = 0; i < 3; ++i) {
+        long long cross = (triples[i][2] - triples[i][0]) * (triples[i][5] - triples[i][1]) -
+                          (triples[i][3] - triples[i][1]) * (triples[i][4] - triples[i][0]);
+        collinear += cross == 0 ? 1 : 0;
+    }
+    int result = collinear;
+    (void)result;
+}
+
+void locate_highest_set_bit() {
+    unsigned int value = 0x002A5C10u;
+    int position = -1;
+    unsigned int scan = value;
+    while (scan != 0u) {
+        scan >>= 1;
+        ++position;
+    }
+    int result = position;
+    (void)result;
+}
+
 extern "C" int amber_prism();
 extern "C" void misty_quartz();
 extern "C" void still_fjord();
@@ -44,6 +68,8 @@ int main() {
     leading_zeros();
     reverse_digits();
     swap_values();
+    test_three_points_collinear();
+    locate_highest_set_bit();
     misty_quartz();
     still_fjord();
     clever_marble();
