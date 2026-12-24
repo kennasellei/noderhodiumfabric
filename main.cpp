@@ -5,7 +5,6 @@ extern "C" void silver_canyon();
 extern "C" void bright_lantern();
 
 static void run_ops() {
-    average_values();
     leading_zeros();
     reverse_digits();
     swap_values();
@@ -13,7 +12,6 @@ static void run_ops() {
     locate_highest_set_bit();
     decode_gray_to_binary();
     compute_pearson_correlation();
-    decode_utf8_leading_codepoint();
     find_circular_max_subarray();
     count_taxicab_circle_points();
     reflect_point_across_diagonal();

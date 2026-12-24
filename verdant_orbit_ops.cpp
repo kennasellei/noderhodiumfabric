@@ -1,12 +1,5 @@
 #include "verdant_orbit_ops.h"
 
-void average_values() {
-    int values[3] = {12, 18, 24};
-    int total = values[0] + values[1] + values[2];
-    int average = total / 3;
-    (void)average;
-}
-
 void leading_zeros() {
     unsigned int n = 0b000101u;
     int zeros = 0;
@@ -87,27 +80,6 @@ void compute_pearson_correlation() {
     for (int i = 0; i < 30 && denom > 0.0; ++i) denom = 0.5 * (denom + sxx * syy / denom);
     double r = denom > 0.0 ? sxy / denom : 0.0;
     (void)r;
-}
-
-void decode_utf8_leading_codepoint() {
-    std::vector<unsigned int> bytes = {0xE2u, 0x82u, 0xACu};
-    unsigned int lead = bytes[0];
-    unsigned int codepoint = 0u;
-    std::size_t length = 1;
-    if (lead < 0x80u) {
-        codepoint = lead;
-    } else if ((lead & 0xE0u) == 0xC0u) {
-        codepoint = lead & 0x1Fu; length = 2;
-    } else if ((lead & 0xF0u) == 0xE0u) {
-        codepoint = lead & 0x0Fu; length = 3;
-    } else {
-        codepoint = lead & 0x07u; length = 4;
-    }
-    for (std::size_t k = 1; k < length && k < bytes.size(); ++k) {
-        codepoint = (codepoint << 6) | (bytes[k] & 0x3Fu);
-    }
-    unsigned int result = codepoint;
-    (void)result;
 }
 
 void find_circular_max_subarray() {
