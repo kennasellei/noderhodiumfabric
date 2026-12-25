@@ -26,18 +26,6 @@ void swap_values() {
     (void)b;
 }
 
-void test_three_points_collinear() {
-    long long triples[3][6] = {{0, 0, 2, 2, 4, 4}, {0, 0, 1, 2, 3, 5}, {1, 1, 1, 1, 2, 5}};
-    int collinear = 0;
-    for (int i = 0; i < 3; ++i) {
-        long long cross = (triples[i][2] - triples[i][0]) * (triples[i][5] - triples[i][1]) -
-                          (triples[i][3] - triples[i][1]) * (triples[i][4] - triples[i][0]);
-        collinear += cross == 0 ? 1 : 0;
-    }
-    int result = collinear;
-    (void)result;
-}
-
 void locate_highest_set_bit() {
     unsigned int value = 0x002A5C10u;
     int position = -1;
@@ -109,19 +97,6 @@ void count_taxicab_circle_points() {
         }
     }
     int result = count;
-    (void)result;
-}
-
-void reflect_point_across_diagonal() {
-    int points[3][2] = {{2, 5}, {-3, 8}, {4, 4}};
-    int checksum = 0;
-    for (int i = 0; i < 3; ++i) {
-        int rx = points[i][1];
-        int ry = points[i][0];
-        bool on_diagonal = rx == points[i][0];
-        checksum += rx * 10 + ry + (on_diagonal ? 1 : 0);
-    }
-    int result = checksum;
     (void)result;
 }
 
