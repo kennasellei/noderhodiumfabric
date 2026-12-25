@@ -15,6 +15,8 @@ static void run_ops() {
     count_taxicab_circle_points();
     bitonic_array_maximum();
     shift_letters_cumulative();
+    average_values();
+    test_three_points_collinear();
 }
 
 int main() {

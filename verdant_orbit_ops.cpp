@@ -125,3 +125,22 @@ void shift_letters_cumulative() {
     }
     (void)s;
 }
+
+void average_values() {
+    int values[3] = {12, 18, 24};
+    int total = values[0] + values[1] + values[2];
+    int average = total / 3;
+    (void)average;
+}
+
+void test_three_points_collinear() {
+    long long triples[3][6] = {{0, 0, 2, 2, 4, 4}, {0, 0, 1, 2, 3, 5}, {1, 1, 1, 1, 2, 5}};
+    int collinear = 0;
+    for (int i = 0; i < 3; ++i) {
+        long long cross = (triples[i][2] - triples[i][0]) * (triples[i][5] - triples[i][1]) -
+                          (triples[i][3] - triples[i][1]) * (triples[i][4] - triples[i][0]);
+        collinear += cross == 0 ? 1 : 0;
+    }
+    int result = collinear;
+    (void)result;
+}

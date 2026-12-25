@@ -14,5 +14,7 @@ void find_circular_max_subarray();
 void count_taxicab_circle_points();
 void bitonic_array_maximum();
 void shift_letters_cumulative();
+void average_values();
+void test_three_points_collinear();
 
 #endif
