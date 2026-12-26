@@ -16,5 +16,7 @@ void bitonic_array_maximum();
 void shift_letters_cumulative();
 void average_values();
 void test_three_points_collinear();
+void decode_utf8_leading_codepoint();
+void reflect_point_across_diagonal();
 
 #endif

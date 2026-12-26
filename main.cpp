@@ -17,6 +17,8 @@ static void run_ops() {
     shift_letters_cumulative();
     average_values();
     test_three_points_collinear();
+    decode_utf8_leading_codepoint();
+    reflect_point_across_diagonal();
 }
 
 int main() {
