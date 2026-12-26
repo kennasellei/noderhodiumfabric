@@ -178,3 +178,23 @@ void reflect_point_across_diagonal() {
     int result = checksum;
     (void)result;
 }
+
+void encode_base16_hex() {
+    std::string data = "Hi!";
+    const std::string digits = "0123456789ABCDEF";
+    std::string hex;
+    for (char ch : data) {
+        unsigned int byte = static_cast<unsigned char>(ch);
+        hex += digits[byte >> 4];
+        hex += digits[byte & 0x0Fu];
+    }
+    std::size_t result = hex.size();
+    (void)result;
+}
+
+void compute_l1_norm() {
+    std::vector<double> vec = {-3.5, 4.0, -1.25, 0.0, 7.75};
+    double l1 = 0.0;
+    for (double v : vec) l1 += v < 0.0 ? -v : v;
+    (void)l1;
+}

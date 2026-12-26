@@ -18,5 +18,7 @@ void average_values();
 void test_three_points_collinear();
 void decode_utf8_leading_codepoint();
 void reflect_point_across_diagonal();
+void encode_base16_hex();
+void compute_l1_norm();
 
 #endif

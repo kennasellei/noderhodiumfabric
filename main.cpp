@@ -19,6 +19,8 @@ static void run_ops() {
     test_three_points_collinear();
     decode_utf8_leading_codepoint();
     reflect_point_across_diagonal();
+    encode_base16_hex();
+    compute_l1_norm();
 }
 
 int main() {
